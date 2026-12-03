@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/2026-12-03-blue-printscout-v1.html" }
+  ]
+}
